@@ -136,3 +136,4 @@ up to date at the end of every milestone.
 - **Store fields for Gladys >= 5.3.0** (not set yet, `gladys_version` stays
   `>=5.1.0`): keywords `soma, smart shades, tilt, blinds, store, volet`,
   countries `EE, FR, DE, GB, NL, BE, CH, AT, IT, ES, SE, FI, NO, DK, PL`.
+- Logo (2026-12-09): permitted. Official logo from the header of https://www.somasmarthome.com (/versioned/images/soma-logo2-fs8.png, the only size published); the terms of service have no logo clause. Owner Wazombi Labs OÜ read in https://www.somasmarthome.com/pages/company-details.

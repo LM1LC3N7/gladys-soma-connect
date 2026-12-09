@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Cover: the official logo of SOMA (with its trademark notice)
+
 ## [0.1.3] - 2026-12-03
 
 ### Security

@@ -47,3 +47,5 @@ gives the magnitude of its position and `closed_upwards` when its slats close
 upwards), the `type` of `list_devices` (missing before Connect 2.2.6: a shade),
 the `result` field that says success, and the battery reading
 (`battery_percentage`, else `battery_level` where 360 is empty and 410 full).
+
+SOMA, SOMA Connect and the SOMA logo are trademarks of Wazombi Labs OÜ. This integration is unofficial and is not affiliated with, endorsed or sponsored by Wazombi Labs OÜ.

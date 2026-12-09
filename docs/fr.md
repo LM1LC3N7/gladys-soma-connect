@@ -124,3 +124,5 @@ ne part pas, dans ces cas seulement :
   après un **Scan** dans l'onglet Découverte.
 - Jamais testée avec un vrai SOMA Connect : la forme des adresses, les
   réponses et le temps de réponse de SOMA Connect restent à vérifier.
+
+SOMA, SOMA Connect et le logo SOMA sont des marques de Wazombi Labs OÜ. Cette intégration est non officielle, sans lien avec Wazombi Labs OÜ ni approuvée par Wazombi Labs OÜ.

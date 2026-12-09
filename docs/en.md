@@ -115,3 +115,5 @@ again. It is refused, or not sent, in these cases only:
   **Scan** in the Discovery tab.
 - Never tested with a real SOMA Connect: the URL forms, the answers and the
   time SOMA Connect takes to answer are to be checked.
+
+SOMA, SOMA Connect and the SOMA logo are trademarks of Wazombi Labs OÜ. This integration is unofficial and is not affiliated with, endorsed or sponsored by Wazombi Labs OÜ.

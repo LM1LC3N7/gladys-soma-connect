@@ -79,5 +79,5 @@ decisions and what is left.
 
 Apache-2.0 (see [LICENSE](LICENSE)); ported logic under MIT (pysoma) and
 Apache-2.0 (Home Assistant), see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-SOMA is a trademark of Wazombi Labs OÜ; this project is not affiliated with
-Wazombi Labs.
+
+SOMA, SOMA Connect and the SOMA logo are trademarks of Wazombi Labs OÜ. This integration is unofficial and is not affiliated with, endorsed or sponsored by Wazombi Labs OÜ.
